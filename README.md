@@ -65,7 +65,7 @@ Katmanlı mimari, kurumsal projelerde yaygın olarak tercih edilen bir mimari de
 
 Komut:
 ```bash
-git clone https://tfs.jandarma.gov.tr/tfs/IBS_Yazilim_Surec_Yonetimi/JugaLayeredSolutionTemplate/_git/JugaLayeredSolutionTemplate
+git clone
 
 ```
 
@@ -81,7 +81,7 @@ Artık dotnet new juga-clean-arch komutunu tanımladınız.🙏
 ### Adım 3:  Proje Oluşturma
 Projeyi oluşturmak istediğiniz dizinde aşağıdaki komutu yazın:
 ```bash
-dotnet new juga-layered -o Projeİsmi --force
+dotnet new layered -o Projeİsmi --force
 
 ```
 Projeniz bu komutla birlikte oluştu. Örnek projeyi ayağa kaldırıp swagger üzerinden test edebilirsiniz. 💪
