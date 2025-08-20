@@ -1,0 +1,11 @@
+﻿global using Juga.Abstractions.Logging;
+global using Juga.Api.Extensions;
+global using Juga.Api.Helpers;
+global using Juga.Caching.InMemory.Configuration;
+global using Juga.DataAudit.Common;
+global using Juga.Logging.Serilog.Extensions;
+global using Layered.Infrastructure.Persistence;
+global using Microsoft.AspNetCore.Mvc.ApiExplorer;
+global using Microsoft.EntityFrameworkCore;
+global using Serilog;
+global using System.Reflection;
